@@ -6,6 +6,7 @@ Debugging Electron
 
 [Nodejs API Reference](https://nodejs.org/dist/latest-v14.x/docs/api/all.html)
 
+[Link to Course Material for: Master Electron Framework And Build 5 Advanced Desktop Apps](https://github.com/awal-dev)
 
 
 # Photon
