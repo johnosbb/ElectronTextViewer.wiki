@@ -12,3 +12,6 @@ Debugging Electron
 # Photon
 [Photon API and Documentation](http://photonkit.com/)
 
+# Logging
+## Node.js Logging options
+[Logging Libraries](https://www.loggly.com/blog/node-js-libraries-make-sophisticated-logging-simpler/)
