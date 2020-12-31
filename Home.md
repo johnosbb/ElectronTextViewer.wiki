@@ -25,5 +25,7 @@ npm install electron-packager --save-dev
 ## For use from the CLI
 npm install electron-packager -g
 
-# Installing WINE
+## Installing WINE
 [For Ubuntu 16](https://wine.htmlvalidator.com/install-wine-on-ubuntu-16.04.html)
+
+* [Packaging tutorial](https://www.christianengvall.se/electron-packager-tutorial/)
