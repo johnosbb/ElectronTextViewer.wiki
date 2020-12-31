@@ -16,3 +16,11 @@ Debugging Electron
 ## Node.js Logging options
 [Logging Libraries](https://www.loggly.com/blog/node-js-libraries-make-sophisticated-logging-simpler/)
 [ulog - small foot print logger](https://www.npmjs.com/package/ulog)
+
+# Packaging
+
+## For use in npm scripts (recommended)
+npm install electron-packager --save-dev
+
+## For use from the CLI
+npm install electron-packager -g
