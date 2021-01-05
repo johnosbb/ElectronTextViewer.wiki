@@ -10,10 +10,10 @@ Debugging Electron
 
 #Basic
 * npm install electron
-* Add a start instruction to  package.json</br>
-` "scripts": {`</br>
-    `"start": "electron ."`</br>
-  `},`</br>
+* Add a start instruction to  package.json/<br>
+` "scripts": {`/<br>
+    `"start": "electron ."`/<br>
+  `},`/<br>
 
 # Photon
 [Photon API and Documentation](http://photonkit.com/)
