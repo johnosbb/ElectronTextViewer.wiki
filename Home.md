@@ -8,7 +8,7 @@ Debugging Electron
 
 [Link to Course Material for: Master Electron Framework And Build 5 Advanced Desktop Apps](https://github.com/awal-dev)
 
-#Basic
+# Basic
 * npm install electron
 * Add a start instruction to  package.json<br>
 ` "scripts": {`<br>
