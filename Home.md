@@ -2,8 +2,8 @@
 [[Installing On Ubuntu]]
 
 Debugging Electron
-[Guide to Electron Debugging](https://www.electronjs.org/docs/tutorial/debugging-vscode)
-[Enabling Developer Tools](https://discuss.atom.io/t/how-to-make-developer-tools-appear/16232/9)
+* [Guide to Electron Debugging](https://www.electronjs.org/docs/tutorial/debugging-vscode)
+* [Enabling Developer Tools](https://discuss.atom.io/t/how-to-make-developer-tools-appear/16232/9)
 
 [Nodejs API Reference](https://nodejs.org/dist/latest-v14.x/docs/api/all.html)
 
