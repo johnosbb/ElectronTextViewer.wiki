@@ -5,6 +5,10 @@ Debugging Electron
 * [Guide to Electron Debugging](https://www.electronjs.org/docs/tutorial/debugging-vscode)
 * [Enabling Developer Tools](https://discuss.atom.io/t/how-to-make-developer-tools-appear/16232/9)
 
+
+##Boiler Plate Code
+* [Github](https://github.com/sindresorhus/electron-boilerplate)
+
 [Nodejs API Reference](https://nodejs.org/dist/latest-v14.x/docs/api/all.html)
 
 [Link to Course Material for: Master Electron Framework And Build 5 Advanced Desktop Apps](https://github.com/awal-dev)
