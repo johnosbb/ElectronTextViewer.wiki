@@ -27,7 +27,8 @@ Debugging Electron
 ## Node.js Logging options
 [Logging Libraries](https://www.loggly.com/blog/node-js-libraries-make-sophisticated-logging-simpler/)
 [ulog - small foot print logger](https://www.npmjs.com/package/ulog)
-
+#Structure
+* [Including libraries and other modules](https://www.stanleyulili.com/node/node-modules-import-and-use-functions-from-another-file/)
 # Packaging
 
 ## For use in npm scripts (recommended)
