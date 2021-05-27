@@ -41,3 +41,7 @@ npm install electron-packager -g
 [For Ubuntu 16](https://wine.htmlvalidator.com/install-wine-on-ubuntu-16.04.html)
 
 * [Packaging tutorial](https://www.christianengvall.se/electron-packager-tutorial/)
+
+
+##Chrome Settings
+chrome://flags/
