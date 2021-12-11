@@ -43,5 +43,9 @@ npm install electron-packager -g
 * [Packaging tutorial](https://www.christianengvall.se/electron-packager-tutorial/)
 
 
-##Chrome Settings
+## Chrome Settings
 chrome://flags/
+
+## Guide to Electron Programming
+
+[Electron Programming](https://livebook.manning.com/book/electron-in-action/chapter-6/)
